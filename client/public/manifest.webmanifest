@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "name": "車燈廠會議室預約",
+  "short_name": "車燈廠預約",
+  "description": "車燈廠會議室預約與管理後台",
+  "start_url": "/admin",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#1b2838",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
